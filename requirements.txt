@@ -1,6 +1,0 @@
-streamlit
-pandas
-joblib
-# Ganti baris di bawah dengan versi scikit-learn dari Google Colab-mu, contoh: scikit-learn==1.6.1
-# (cek di Colab dengan: import sklearn; print(sklearn.__version__))
-scikit-learn==1.6.1
